@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+            <div class="item" id="home" >
+                <h1>Home</h1>
+                <div id="screen-home"><h2 id="homeValue"></h2>
+                
+            </div>
+            <div class="btns">
+                <button onClick="addHome(1)">+1</button>
+                <button onClick="addHome(2)">+2</button>
+                <button onClick="addHome(3)">+3</button>
+            </div>
+            </div>
+            <div class="item" id="guest" >
+                <h1>Guest</h1>
+                <div id="screen-guest"><h2 id="guestValue">12</h2>
+                
+            </div>
+            <div class="btns">
+                <button onClick="addGuest(1)">+1</button>
+                <button onClick="addGuest(2)">+2</button>
+                <button onClick="addGuest(3)">+3</button>
+            </div>
+            </div>
+            <div class="btn"> 
+                
+                <button onClick="reset()">Reset</button>
+                
+            </div>
+           
+            
+
+
+
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
